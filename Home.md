@@ -1,1 +1,1 @@
-Welcome to the grooveboat wiki! Test.
+Welcome to the grooveboat wiki!
